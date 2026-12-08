@@ -1,1 +1,5 @@
 theme: jekyll-theme-tactile
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
